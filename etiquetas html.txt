@@ -1,0 +1,163 @@
+#Estructura y Metadatos
+
+html: 
+    #Envuelve todo el codigo de la pagina. <html>...</html>
+
+head: 
+    #Contiene informacion para el navegador (configuracion). <head>...</head>
+
+title: 
+    #El nombre que aparece en la pestaña de arriba. <title>Mi web</title>
+
+body: 
+    #Es el cuerpo, aqui va todo lo que el usuario ve. <body>...</body>
+
+meta: 
+    #Datos ocultos como el idioma o descripcion. <meta charset="UTF-8">
+
+link: 
+    #Conecta la pagina con archivos de diseño (CSS). <link rel="stylesheet" href="estilo.css">
+
+script: 
+    #Se usa para meter codigo de movimiento (JavaScript). <script src="app.js"></script>
+
+style: 
+    #Para escribir diseño directamente en el HTML. <style> h1 {color: red;} </style>
+
+#Texto y Contenido
+
+h1: 
+    #El titulo mas grande e importante. <h1>Hola</h1>
+
+h2: 
+    #Un subtitulo de segundo nivel. <h2>Subtema</h2>
+
+h3: 
+    #Titulo de tercer nivel. <h3>Detalle</h3>
+
+p: 
+    #Para escribir parrafos de texto. <p>Soy un texto.</p>
+
+br: 
+    #Da un salto de linea (como un Enter). <br>
+
+hr: 
+    #Dibuja una linea horizontal para separar. <hr>
+
+strong: 
+    #Pone el texto en negrita. <strong>Importante</strong>
+
+em: 
+    #Pone el texto en cursiva. <em>Enfasis</em>
+
+span:
+    #Para aplicar estilo a una palabra suelta. <span>Algo</span>
+
+div: 
+    #Una caja para agrupar otros elementos. <div>...</div>
+
+blockquote: 
+    #Para poner una cita de otro autor. <blockquote>Frase celebre</blockquote>
+
+pre: 
+    #Respeta los espacios y saltos de linea tal cual. <pre>Texto  fijo</pre>
+
+code: 
+    #Para mostrar fragmentos de codigo. <code>print("Hola")</code>
+
+#Listas
+
+ul: 
+    #Una lista con puntos (desordenada). <ul>...</ul>
+
+ol: 
+    #Una lista con numeros (ordenada). <ol>...</ol>
+
+li: 
+    #Un elemento dentro de una lista. <li>Elemento</li>
+
+#Enlaces y Multimedia
+
+a: 
+    #Un enlace para ir a otra pagina. <a href="https://google.com">Ir</a>
+
+img: 
+    #Para mostrar una imagen. <img src="foto.jpg" alt="descripcion">
+
+video: 
+    #Para poner videos. <video src="peli.mp4"></video>
+
+audio: 
+    #Para poner sonidos. <audio src="musica.mp3"></audio>
+
+iframe: 
+    #Muestra otra pagina web dentro de la tuya. <iframe src="url"></iframe>
+
+#Tablas
+
+table: 
+    #Crea una tabla. <table>...</table>
+
+tr: 
+    #Una fila de la tabla. <tr>...</tr>
+
+th: 
+    #Una celda de encabezado (negrita). <th>Nombre</th>
+
+td: 
+    #Una celda de datos normal. <td>Juan</td>
+
+thead: 
+    #La parte de arriba de la tabla. <thead>...</thead>
+
+tbody: 
+    #El cuerpo donde estan los datos. <tbody>...</tbody>
+
+#Formularios (Entrada de datos)
+
+form: 
+    #El contenedor de un formulario. <form>...</form>
+
+input: 
+    #Un cuadro para escribir texto. <input type="text">
+
+label: 
+    #El nombre o etiqueta de un cuadro de texto. <label>Nombre:</label>
+
+textarea: 
+    #Un cuadro grande para escribir mucho texto. <textarea></textarea>
+
+button: 
+    #Un boton que se puede pulsar. <button>Enviar</button>
+
+select: 
+    #Una lista desplegable de opciones. <select>...</select>
+
+option: 
+    #Una opcion dentro del desplegable. <option>Opcion 1</option>
+
+#Etiquetas de Seccion (Semanticas)
+
+header: 
+    #La parte de arriba de la pagina o de una caja. <header>...</header>
+
+nav: 
+    #Donde van los enlaces del menu. <nav>...</nav>
+
+main: 
+    #El contenido principal y unico de la pagina. <main>...</main>
+
+section: 
+    #Una seccion de contenido tematico. <section>...</section>
+
+article:
+    #Una noticia o post independiente. <article>...</article>
+
+aside: 
+    #Una barra lateral con cosas extra. <aside>...</aside>
+
+footer: 
+    #El pie de pagina (donde van los derechos). <footer>...</footer>
+
+details: 
+    #Un menu que se abre y se cierra al hacer clic. <details>...</details>

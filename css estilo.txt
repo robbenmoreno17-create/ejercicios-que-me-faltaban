@@ -1,0 +1,123 @@
+Colores y Fondos
+color: Cambia el color del texto.
+
+Ejemplo: color: blue;
+
+Se aplica en: Cualquier elemento con texto (p, h1, span).
+
+background-color: Cambia el color de fondo de una caja.
+
+Ejemplo: background-color: yellow;
+
+Se aplica en: Divs, body, botones, secciones.
+
+background-image: Pone una imagen de fondo.
+
+Ejemplo: background-image: url('foto.jpg');
+
+Se aplica en: Contenedores grandes o el body.
+
+Texto y Tipografia
+font-size: Cambia el tamaño de la letra.
+
+Ejemplo: font-size: 20px;
+
+Se aplica en: Titulos y parrafos.
+
+font-family: Cambia el tipo de letra (la fuente).
+
+Ejemplo: font-family: Arial;
+
+Se aplica en: Todo el texto de la pagina.
+
+text-align: Alinea el texto a la izquierda, derecha o centro.
+
+Ejemplo: text-align: center;
+
+Se aplica en: Bloques de texto o contenedores.
+
+font-weight: Define que tan gruesa es la letra (negrita).
+
+Ejemplo: font-weight: bold;
+
+Se aplica en: Titulos o palabras clave.
+
+text-decoration: Quita o pone lineas al texto (como el subrayado).
+
+Ejemplo: text-decoration: none; (para quitar rayas a los enlaces).
+
+Se aplica en: Enlaces (a).
+
+El Modelo de Caja (Espacios y Bordes)
+margin: Crea espacio por FUERA de la caja (separa elementos).
+
+Ejemplo: margin: 10px;
+
+Se aplica en: Cualquier etiqueta que necesite separarse de otra.
+
+padding: Crea espacio por DENTRO de la caja (aleja el contenido del borde).
+
+Ejemplo: padding: 15px;
+
+Se aplica en: Botones, cuadros de texto y divs.
+
+border: Pone un borde alrededor de la caja.
+
+Ejemplo: border: 2px solid black;
+
+Se aplica en: Imagenes, botones y contenedores.
+
+width: Define el ancho de un elemento.
+
+Ejemplo: width: 300px;
+
+Se aplica en: Divs, imagenes y videos.
+
+height: Define el alto de un elemento.
+
+Ejemplo: height: 100px;
+
+Se aplica en: Secciones de la pagina.
+
+border-radius: Redondea las esquinas de una caja.
+
+Ejemplo: border-radius: 10px;
+
+Se aplica en: Botones y fotos.
+
+Diseño y Posicion (Layout)
+display: Define como se comporta la caja (si ocupa toda la linea o solo un trozo).
+
+Ejemplo: display: flex; (para alinear cosas facilmente).
+
+Se aplica en: Contenedores (div).
+
+position: Sirve para mover cosas a lugares exactos de la pantalla.
+
+Ejemplo: position: fixed; (se queda pegado aunque bajes la pagina).
+
+Se aplica en: Menus de navegacion y ventanas flotantes.
+
+justify-content: Alinea elementos dentro de una caja con "flex".
+
+Ejemplo: justify-content: space-between;
+
+Se aplica en: Menus y grupos de tarjetas.
+
+gap: Crea espacio automatico entre elementos de una lista o grupo.
+
+Ejemplo: gap: 20px;
+
+Se aplica en: Contenedores con display: flex o grid.
+
+opacity: Hace que algo sea transparente o solido.
+
+Ejemplo: opacity: 0.5;
+
+Se aplica en: Imagenes o fondos decorativos.
+
+cursor: Cambia la forma del raton cuando pasas por encima.
+
+Ejemplo: cursor: pointer; (pone la manita).
+
+Se aplica en: Botones y enlaces.

@@ -1,0 +1,22 @@
+DESCRIPCION
+
+DOM (Document Object Model): el DOM o ARBOL DOM se refiere a la estructura de un documento HTML.
+Una pagina HTML esta formada por diferentes etiquetas puestas una dentro de la otra a forma de arbol
+En Javascript cuando se habla de DOM se refiere a este arbol por el que se podra acceder y modificar elementos del HTML mediante Javascript
+Añadiendo etiquetas, modificar o eliminar otras, cambiar atributos HTML etc
+Desde el navegador la forma de acceder al DOM es a traves de un objeto Javascript llamado "document" que representa el arbol DOM
+Mas concretamente la pagina del navegador donde nos encontramos
+
+COMO MANIPULAR EL DOM CON JAVASCRIPT
+
+1: Busca el elemento que quieres cambiar usando selectores (ID o clase)
+
+2: Una vez que lo encuentras puedes modificarlo "borrarlo, cambiar texto, color, etc"
+
+EJEMPLOS
+
+1: document.getElementById("titulo").innerText = "¡Bienvenido!"; 
+(Busca el elemento con el ID "titulo" y le cambia el texto por dentro)
+
+2: document.body.style.backgroundColor = "black";
+(Accede directamente al cuerpo de la pagina (body) y modifica su propiedad de estilo de color de fondo)
